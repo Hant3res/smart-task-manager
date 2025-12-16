@@ -1,0 +1,11 @@
+bin/
+obj/
+packages/
+publish/
+tasks.json
+*.user
+*.suo
+*.cache
+*.vs/
+TestResults/
+coverage.*
